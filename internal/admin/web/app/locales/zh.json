@@ -678,7 +678,7 @@
  "admin.rules.bite": "钓场与鱼口",
  "admin.rules.close_2": "关闭后生命值始终是满的，药品也不会消耗。",
  "admin.rules.close_3": "竿在水里时精力暂停恢复，收竿后再恢复。关闭则一直正常恢复。",
- "admin.rules.close_4": "鱼咬钩前先轻嘬几下，抬竿太早会钓空。关闭后第一次抬竿不会判嘬饵。",
+ "admin.rules.close_4": "鱼咬钩前先轻嘬几下，抬竿太早会钓空。关闭后第一次抬竿不会判嘬饵。开关只在发鱼端真的按钩型筛过本尾鱼（hook_spawn_match_strength>0 且关闭档位比例）时才有几何可判，默认发鱼方式下属于空操作。",
  "admin.rules.count": "填相对数量，会自动换算成百分比。",
  "admin.rules.discard": "放弃并切换",
  "admin.rules.fish": "拟饵按鱼种食性筛选。浮钓落点有水深数据时，饵离活动水层越远，该鱼的权重越低。",

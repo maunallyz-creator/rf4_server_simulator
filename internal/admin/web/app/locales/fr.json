@@ -678,7 +678,7 @@
  "admin.rules.bite": "Plans d'eau et activité de touche",
  "admin.rules.close_2": "Une fois désactivé, les points de vie restent toujours au maximum et les remèdes ne sont pas consommés.",
  "admin.rules.close_3": "L'énergie cesse de se régénérer tant que la canne est à l'eau et reprend une fois la canne retirée. Désactivé, elle se régénère normalement en continu.",
- "admin.rules.close_4": "Avant de mordre, le poisson tâte l'appât à plusieurs reprises ; un ferrage trop précoce rate la prise. Une fois désactivé, le premier ferrage ne déclenche pas de tâtage.",
+ "admin.rules.close_4": "Avant de mordre, le poisson tâte l'appât à plusieurs reprises ; un ferrage trop précoce rate la prise. Une fois désactivé, le premier ferrage ne déclenche pas de tâtage. L'interrupteur n'a de géométrie à juger que si le côté apparition a réellement filtré ce poisson par type d'hameçon (hook_spawn_match_strength>0 avec le ratio de classes désactivé) ; en mode d'apparition par défaut, il est sans effet.",
  "admin.rules.count": "Saisissez des quantités relatives : la conversion en pourcentage est automatique.",
  "admin.rules.discard": "Abandonner et changer",
  "admin.rules.fish": "Les leurres sont filtrés selon le régime des espèces. En pêche au flotteur, quand le point de chute dispose de données de profondeur, plus l'appât s'éloigne de la couche d'activité, plus la pondération de l'espèce diminue.",

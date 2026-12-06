@@ -678,7 +678,7 @@
  "admin.rules.bite": "Fishing rules",
  "admin.rules.close_2": "When off, health stays full and medicine is never consumed.",
  "admin.rules.close_3": "Stamina stops recovering while the rod is in the water and resumes after reeling in. When off it keeps recovering normally.",
- "admin.rules.close_4": "Fish nibble a few times before biting; striking too early lands nothing. When off, the first strike is never judged as a nibble.",
+ "admin.rules.close_4": "Fish nibble a few times before biting; striking too early lands nothing. When off, the first strike is never judged as a nibble. The switch only has geometry to judge when the spawn side actually screened this fish by hook type (hook_spawn_match_strength>0 with grade ratio off); under the default spawn mode it is a no-op.",
  "admin.rules.count": "Enter a relative amount; it is converted to a percentage automatically.",
  "admin.rules.discard": "Discard and switch",
  "admin.rules.fish": "Lures are filtered by each species' diet. When the float cast has depth data, the further the bait sits from the active layer, the lower that species' weight.",
